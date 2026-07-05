@@ -1,0 +1,2 @@
+# anagram-solver
+Finds anagrams
